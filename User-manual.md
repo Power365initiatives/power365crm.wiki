@@ -1,6 +1,7 @@
 ## Access to the specific Model Driven App
 
 After installing the Core solution and the Sales solution, go to your list of apps and enter into the Sales Center Model Driven App:
+
 ![image](https://github.com/Power365initiatives/power365crm/assets/117593801/9e5d3fff-3d02-4f31-b459-1a8bd62ea1a5)
 
 ## Creating a Prospect
